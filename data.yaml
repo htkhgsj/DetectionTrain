@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 4
+names: ['Close_empty', 'Close_full', 'Open_empty', 'Open_full']
+
+roboflow:
+  workspace: new-workspace-9zrt4
+  project: garbage-can
+  version: 13
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/new-workspace-9zrt4/garbage-can/dataset/13
